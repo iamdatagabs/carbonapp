@@ -156,7 +156,11 @@
     } catch (error) { status.textContent = error.message; }
   }
 
-  $("refreshData").addEventListener("click", () => {\n    targetCache.clear(); profileCache.clear();\n    refresh();\n  });\n  target.addEventListener("change", refresh);
+  $("refreshData").addEventListener("click", () => {
+    targetCache.clear(); profileCache.clear();
+    refresh();
+  });
+  target.addEventListener("change", refresh);
   $("pointsSelect").addEventListener("change", () => refreshComparison().catch(e => status.textContent = e.message));
   $("catalogSearch").addEventListener("input", renderCatalog);
   $("exportCsv").addEventListener("click", () => {});
