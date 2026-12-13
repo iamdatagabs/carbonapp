@@ -19,7 +19,7 @@
     .toolbar{display:flex;flex-wrap:wrap;gap:18px;align-items:end;padding:18px;margin-bottom:18px}
     label{display:grid;gap:5px;font-size:.8rem;font-weight:700;color:var(--muted)}
     select,input{min-width:150px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font:inherit}
-    .status{margin-left:auto;color:var(--muted);font-size:.85rem}
+    .status{margin-left:auto;color:var(--muted);font-size:.85rem}\n    .toolbar button{border:0;border-radius:9px;background:var(--green);color:white;padding:10px 15px;font:inherit;font-weight:650;cursor:pointer}
     .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
     .metric{padding:16px}.metric small{display:block;color:var(--muted)}.metric strong{font:1.6rem Georgia,serif}
     .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{padding:16px;min-width:0;margin-bottom:18px}
@@ -47,7 +47,7 @@
     <label>Alvo
       <select id="target"><option value="TOC">Carbono orgânico total (TOC)</option><option value="N">Nitrogênio (N)</option></select>
     </label>
-    <div class="status" id="status" role="status">Conectando à API…</div>
+    <button id="refreshData" type="button">Atualizar dados</button>\n    <div class="status" id="status" role="status" aria-live="polite">Conectando à API…</div>
   </section>
   <section class="metrics">
     <div class="metric"><small>Observações na base</small><strong id="rows">—</strong></div>
