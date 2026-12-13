@@ -202,3 +202,8 @@ This snippet illustrates the API only; final artifacts must be trained under the
 ## Provenance and license
 
 The original master's research is documented in `docs/Dissertacao.pdf`. Laboratory units, reference methods and sample identifier semantics should be cited from the corresponding original records before confirmatory claims are made. A repository license has not yet been specified; reuse and redistribution remain subject to applicable rights and permissions.
+
+
+## Dashboard refresh
+
+The public research dashboard now includes an explicit **Atualizar dados** control. It bypasses browser HTTP caching, clears the in-memory profile caches and reloads the selected target from the read-only API. The status line reports the local time of the latest successful dashboard load. The underlying research dataset remains the version configured on the API; this control does not imply a live sensor feed or automatically update laboratory measurements.
