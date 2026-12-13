@@ -7,7 +7,7 @@
   let current = null, catalogRows = [];
 
   async function get(path) {
-    const response = await fetch(base + path);
+    const response = await fetch(base + path, {cache: "no-store"});
     if (!response.ok) throw new Error(`API ${response.status}: ${await response.text()}`);
     return response.json();
   }
@@ -152,11 +152,11 @@
       buildCatalog(data.cloud);
       drawCloud(data.cloud, selectedTarget);
       await refreshComparison();
-      status.textContent = `API conectada · ${data.cloud.points.length} observações de perfil`;
+      status.textContent = `API conectada · ${data.cloud.points.length} observações · atualizado às ${new Date().toLocaleTimeString("pt-BR")}`;
     } catch (error) { status.textContent = error.message; }
   }
 
-  target.addEventListener("change", refresh);
+  $("refreshData").addEventListener("click", () => {\n    targetCache.clear(); profileCache.clear();\n    refresh();\n  });\n  target.addEventListener("change", refresh);
   $("pointsSelect").addEventListener("change", () => refreshComparison().catch(e => status.textContent = e.message));
   $("catalogSearch").addEventListener("input", renderCatalog);
   $("exportCsv").addEventListener("click", () => {});
