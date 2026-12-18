@@ -56,6 +56,10 @@ The initial static audit of `data/raw/[quad]base_nirs_refletancia.csv` recorded 
 
 **Scientific limitations:** TOC units and laboratory reference method must be verified against laboratory documentation. N is exploratory until its units, reference method and provenance are confirmed. A point-by-depth 3D plot is not a geographic soil volume: no geographic coordinates are currently available.
 
+## Methodological transfer to biomedical spectroscopy
+
+This project is an environmental NIR spectroscopy study, not a biomedical or rare-disease dataset. Its reusable methodological contributions include spectral preprocessing and validation, leakage-aware grouped evaluation, uncertainty estimation, feature stability, interpretability, and compact model export. These methods may inform future biomedical spectroscopy or metabolomics workflows, but any transfer requires new disease-specific samples, laboratory reference standards, analytical validation, and independent cohorts. No clinical or rare-disease performance is claimed here.
+
 ## Research core
 
 | Module | Responsibility |
